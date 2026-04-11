@@ -1,0 +1,250 @@
+#
+#    ____ _               ____  _
+#  / ___| | __ _ _ __   |  _ \| |_   _ ___
+# | |   | |/ _` | '_ \  | |_) | | | | / __|
+# | |___| | (_| | | | | |  __/| | |_| \__ \
+#  \____|_|\__,_|_| |_| |_|   |_|\__,_|___/
+#
+# Un plugin creado por Cortez_Romeo (Discord: https://discord.gg/NWbTVddmBM)
+#
+#  Atención:
+#  * Configura '' si deseas desactivar ese mensaje
+#    para listas, simplemente usa (- '')
+#  * Colores hexadecimales soportados
+#  * Recuerda agregar un espacio entre '' para que sea ' ' si quieres
+#    una línea en blanco
+
+rank-display:
+  MEMBER: '&#34eb6bMiembro'
+  MANAGER: '&#1d98d1Gerente'
+  LEADER: '&#e8e51eLíder'
+currency-display:
+  VAULT:
+    symbol: '&6$'
+    name: '&6dinero'
+  PLAYERPOINTS:
+    symbol: '&b۞'
+    name: '&bMoneda'
+  WARPOINT:
+    symbol: '&c✬'
+    name: '&cPunto de Guerra'
+status:
+  ENABLE: '&aActivado'
+  DISABLE: '&cDesactivado'
+subject:
+  name:
+    INVITE: Invitar miembro
+    KICK: Expulsar miembro
+    SETCUSTOMNAME: Cambiar nombre personalizado
+    SETICON: Cambiar icono
+    SPAWN: Teletransportar al spawn
+    SETSPAWN: Establecer punto de spawn
+    SETMESSAGE: Establecer anuncio
+    SETMANAGER: Añadir gerente
+    REMOVEMANAGER: Quitar gerente
+    CHAT: Chat del clan
+    UPGRADE: Mejorar
+    MANAGEALLY: Gestionar aliados
+    OPENSTORAGE: Abrir almacén
+  description:
+    INVITE: Invitar a otros al clan
+    KICK: Expulsar a un miembro del clan
+    SETCUSTOMNAME: Cambiar el nombre personalizado del clan (Códigos de color)
+    SETICON: Cambiar el icono del clan
+    SPAWN: Teletransportarse al punto de spawn del clan
+    SETSPAWN: Establecer el punto de spawn del clan
+    SETMESSAGE: Establecer el anuncio del clan
+    SETMANAGER: Ascender a un miembro a gerente
+    REMOVEMANAGER: Quitar privilegios de gerente a un miembro
+    CHAT: Activar o desactivar el chat del clan
+    UPGRADE: Mejorar el clan
+    MANAGEALLY: Enviar solicitudes de alianza y gestionar aliados
+    OPENSTORAGE: Abrir y gestionar el almacén del clan
+online-status:
+  offline: '&cDESCONECTADO'
+  online: '&aCONECTADO'
+unknown: N/A
+no-messages: <Sin anuncios>
+no-customname: <Sin nombre personalizado>
+time-format:
+  hh-mm-ss: '%hours% horas %minutes% minutos %seconds% segundos'
+  mm-ss: '%minutes% minutos %seconds% segundos'
+  ss: '%seconds% segundos'
+messages:
+  prefix: '&#3498eb&lCLAN&r '
+  clan-message:
+  - '&7&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━'
+  - '    &eAnuncio del Clan &b%formatClanName%'
+  - '&f%message%'
+  - '&7&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━'
+  permission-required: '%prefix%&#d12f1d&l| &fNo tienes permiso para usar este comando. (&e%permission%&f)'
+  non-console-command: '%prefix%&#d12f1d&l| &fLa consola no puede usar este comando.'
+  command-confirmation: '%prefix%&#35d11d&l| &fPor favor escribe el comando nuevamente para confirmar.'
+  not-enough-currency: '%prefix%&#d12f1d&l| &fNo tienes suficiente %currencySymbol%%price% %currencyName%&f.'
+  illegal-minimum-clan-name-length: '%prefix%&#d12f1d&l| &f¡Nombre del clan muy corto! (Mínimo: &e%minimumClanNameLength%&f)'
+  illegal-maximum-clan-name-length: '%prefix%&#d12f1d&l| &f¡Nombre del clan muy largo! (Máximo: &e%maximumClanNameLength%&f)'
+  prohibited-clan-name: '%prefix%&#d12f1d&l| &fEl nombre &e%clanName%&f está prohibido para clanes.'
+  prohibited-character: '%prefix%&#d12f1d&l| &fEl carácter &e%character%&f no está permitido en nombres de clanes.'
+  must-be-in-clan: '%prefix%&#d12f1d&l| &fDebes estar en un clan para hacer esto.'
+  clan-cannot-be-the-same: '%prefix%&#d12f1d&l| &fNo puedes hacer esto con tu propio clan.'
+  target-does-not-exist: '%prefix%&#d12f1d&l| &fLos datos de &e%player%&f no existen.'
+  target-must-be-in-clan: '%prefix%&#d12f1d&l| &e%player%&f debe estar en un clan para hacer esto.'
+  target-clan-membership-error: '%prefix%&#d12f1d&l| &e%player%&f ¡no está en tu clan!'
+  target-clan-ally-membership-error: '%prefix%&#d12f1d&l| &e%clan%&f no es un aliado de tu clan.'
+  required-rank: '%prefix%&#d12f1d&l| &fDebes ser %requiredRank%&f para hacer esto.'
+  invitation-rejection: '%prefix%&#d12f1d&l| &fNo hay invitaciones de clan pendientes.'
+  already-in-clan: '%prefix%&#d12f1d&l| &fYa estás en un clan.'
+  clan-does-not-exist: '%prefix%&#d12f1d&l| &fEl clan &e%clan%&f no existe.'
+  clan-is-full: '%prefix%&#d12f1d&l| &f¡El clan &e%clan%&f está lleno!'
+  join-clan-success: '%prefix%&#35d11d&l| &f¡Te uniste exitosamente al clan &e%clan%&f!'
+  clan-already-exist: '%prefix%&#d12f1d&l| &fYa existe un clan con el nombre &e%clan%&f.'
+  create-clan-success: '%prefix%&#35d11d&l| &f¡Clan &e%clan%&f creado exitosamente!'
+  disband-notification: '%prefix%&#d12f1d&l| &f¡Tu clan (&e%clan%&f) ha sido disuelto!'
+  disband-success: '%prefix%&#35d11d&l| &f¡Clan &e%clan%&f disuelto exitosamente!'
+  disband-fail: '%prefix%&#d12f1d&l| &fError al disolver el clan, por favor contacta a un administrador.'
+  target-already-in-clan: '%prefix%&#d12f1d&l| &e%player%&f ya está en un clan.'
+  not-enough-member-slots: '%prefix%&#d12f1d&l| &f¡Tu clan ha alcanzado el número máximo de miembros!'
+  target-invitation: '%prefix%&#d12f1d&l| &f¡%player%&f ha sido invitado al clan!'
+  invitation-success: '%prefix%&#35d11d&l| &f¡Invitación enviada a &e%player%&f, tiene &e%seconds% segundos&f para aceptar!'
+  incoming-clan-invite: |
+    %prefix%&#35d11d&l| &e%player%&f te invitó a unirte al clan &e%clan%&f, tienes &e%seconds% segundos&f para decidir antes de que expire.
+    &a/clan accept&f para aceptar
+    &c/clan reject&f para rechazar
+  invite-expired: '%prefix%&#d12f1d&l| &fLa invitación al clan &e%clan%&f ha expirado.'
+  inviter-invite-expired: '%prefix%&#d12f1d&l| &fLa invitación a &e%player%&f ha expirado.'
+  self-kick-error: '%prefix%&#d12f1d&l| &fNo puedes expulsarte a ti mismo.'
+  kick-leader-error: '%prefix%&#d12f1d&l| &f¡No puedes expulsar al líder!'
+  target-removal-success: '%prefix%&#35d11d&l| &f¡%player%&f expulsado exitosamente del clan!'
+  kicked-from-clan: '%prefix%&#d12f1d&l| &fFuiste expulsado del clan &e%clan%&f por &e%player%&f.'
+  leader-cannot-leave: '%prefix%&#d12f1d&l| &fNo puedes salir siendo el líder. Debes transferir el liderazgo o disolver el clan.'
+  leave-clan-success: '%prefix%&#35d11d&l| &fSaliste exitosamente del clan &e%clan%&f.'
+  rejected-clan-invite: '%prefix%&#35d11d&l| &fRechazaste exitosamente la invitación del clan &e%clan%&f.'
+  set-custom-name-success: '%prefix%&#35d11d&l| &fNombre personalizado establecido exitosamente para &e%clan%&f a &r%newCustomName%&f.'
+  set-message-success: '%prefix%&#35d11d&l| &fAnuncio del clan establecido exitosamente a &e%newMessage%&f.'
+  self-targeted-error: '%prefix%&#d12f1d&l| &fNo puedes hacer esto contigo mismo.'
+  promote-to-owner-success: '%prefix%&#35d11d&l| &fHas transferido el liderazgo del clan &e%clan%&f a &e%player%&f.'
+  promoted-to-owner: '%prefix%&#35d11d&l| &e%player%&f ha transferido el liderazgo del clan &e%clan%&f a ti!'
+  already-a-manager: '%prefix%&#d12f1d&l| &e%player%&f ya es un gerente.'
+  promote-to-manager-success: '%prefix%&#35d11d&l| &fHas ascendido a &e%player%&f a gerente del clan.'
+  promoted-to-manager: '%prefix%&#35d11d&l| &f¡Has sido ascendido a gerente del clan &e%clan%&f por &e%player%&f!'
+  not-a-manager: '%prefix%&#d12f1d&l| &e%player%&f no es un gerente.'
+  remove-a-manager-success: '%prefix%&#35d11d&l| &fHas quitado los privilegios de gerente a &e%player%&f.'
+  manager-removed: '%prefix%&#d12f1d&l| &fTe han quitado el rol de gerente por &e%player%&f.'
+  already-an-ally: '%prefix%&#d12f1d&l| &fEl clan &e%clan%&f ya es un aliado.'
+  already-sent-ally-invite: '%prefix%&#d12f1d&l| &fYa has enviado una solicitud de alianza al clan &e%clan%&f.'
+  send-ally-invite-success: '%prefix%&#35d11d&l| &f¡Solicitud de alianza enviada exitosamente al clan &e%clan%&f!'
+  accept-ally-invite-success: '%prefix%&#35d11d&l| &fAceptaste la solicitud de alianza del clan &e%clan%&f'
+  reject-ally-invite-success: '%prefix%&#35d11d&l| &fRechazaste la solicitud de alianza del clan &e%clan%&f'
+  remove-ally-success: '%prefix%&#35d11d&l| &f¡Eliminaste al clan &e%clan%&f de tu lista de aliados!'
+  illegally-upgrade-skill: '%prefix%&#d12f1d&l| &fDebes mejorar primero el nivel previo &e%skillLevel%&f.'
+  invalid-icon-value: '%prefix%&#d12f1d&l| &f¡Icono inválido!'
+  set-icon-success: '%prefix%&#35d11d&l| &fIcono del clan establecido exitosamente a &e%value% (Tipo: %type%)&f.'
+  set-spawn-success: '%prefix%&#35d11d&l| &fPunto de spawn establecido exitosamente a (&c%x%&f, &a%y%&f, &b%z%&f [&cx&ay&bz&f]) (Mundo: &e%world%&f).'
+  unknown-spawn-point: '%prefix%&#d12f1d&l| &f¡El clan no tiene un punto de spawn!'
+  spawn-point-count-down: '%prefix%&#35d11d&l| &fSerás teletransportado en &e%seconds% segundos&f, por favor no te muevas.'
+  move-while-spawning: '%prefix%&#d12f1d&l| &f¡Te moviste, teletransportación cancelada!'
+  spawn-success: '%prefix%&#35d11d&l| &fTeletransportado exitosamente al spawn del clan.'
+  change-permission: '%prefix%&#35d11d&l| &fPermiso de rango cambiado para &e%name%&f a: %newRank%'
+  invalid-icon-type: '%prefix%&#d12f1d&l| &fTipo de icono inválido &e%iconType%&f. Tipos válidos: &bMATERIAL&f, &bCUSTOMHEAD&f.'
+  toggle-clan-chat-on: '%prefix%&#35d11d&l| &fChat del clan &aactivado&f.'
+  toggle-clan-chat-off: '%prefix%&#35d11d&l| &fChat del clan &cdesactivado&f.'
+  toggle-clan-pvp-on: '%prefix%&#35d11d&l| &fPvP del clan &aactivado&f. Ahora puedes pelear con miembros y aliados.'
+  toggle-clan-pvp-off: '%prefix%&#35d11d&l| &fPvP del clan &cdesactivado&f.'
+  clan-member-pvp-deny: '%prefix%&#d12f1d&l| &fNo puedes atacar a un miembro del clan. Usa &e/clan pvp&f para activar/desactivar PvP.'
+  clan-member-pvp-deny-victim: '%prefix%&#d12f1d&l| &e%player%&f no tiene activado el PvP del clan. Debe activarlo para recibir daño.'
+  clan-set-spawn-black-list-world: '%prefix%&#d12f1d&l| &f¡Este mundo está en la lista negra para establecer spawn! Usa un mundo diferente.'
+  clan-spawn-black-list-world: '%prefix%&#d12f1d&l| &fNo se puede teletransportar a este mundo. Pídele a un líder que cambie el spawn.'
+  last-page: '%prefix%&#d12f1d&l| &fEstás en la última página.'
+  feature-in-progress: '%prefix%&#d12f1d&l| &fFunción aún en desarrollo, por favor vuelve más tarde...'
+  feature-disabled: '%prefix%&#d12f1d&l| &fEsta función está desactivada por los administradores.'
+  invalid-location: '%prefix%&#d12f1d&l| &f¡No puedes hacer eso aquí! Intenta moverte a una mejor ubicación.'
+  invalid-number: '%prefix%&#d12f1d&l| &f¡Por favor ingresa un número válido!'
+  storage-locked: '%prefix%&#d12f1d&l| &f¡Tu clan no ha desbloqueado el almacén #%storageNumber% aún!'
+  storage-number-exceed-limit: '%prefix%&#d12f1d&l| &fNo puedes abrir un almacén con número mayor a %maxStorageNumber%&f.'
+  using-chat-box:
+    clan-chat: '&r%formatClanName% &eCHAT &f&l| &r%rank% &f%player%&f: %message%'
+    create-clan: '%prefix%&#eaff00&l| &fPor favor escribe el nombre del clan en el chat.'
+    set-custom-name: '%prefix%&#eaff00&l| &fPor favor escribe el nombre personalizado en el chat.'
+    set-message: '%prefix%&#eaff00&l| &fPor favor escribe el anuncio en el chat.'
+    cancel-using-chat-box: '&7Escribe &e%word%&7 para cancelar.'
+    cancel-using-chat-box-success: '&aEntrada por chat cancelada exitosamente.'
+    time-out: '&c¡Se acabó el tiempo!'
+  using-sign-input:
+    inventory-list-search: '%prefix%&#eaff00&l| &fPor favor escribe lo que quieres buscar en el cartel. Tienes &e%seconds% segundos&f restantes.'
+    time-out: '&c¡Se acabó el tiempo!'
+  clan-broadcast:
+    prefix: '&#3498eb&lCLAN &f(%formatClanName%&r) '
+    invite-notification: '%prefix%&#35d11d&l| &r%rank%&e %player%&f envió una invitación de clan a &e%target%&f.'
+    player-join-clan: '%prefix%&#35d11d&l| &e%player%&f se ha unido al clan.'
+    player-removed-from-clan: '%prefix%&#d12f1d&l| &e%player%&f fue expulsado del clan por &r%rank%&e %by%&f.'
+    player-leave-clan: '%prefix%&#d12f1d&l| &e%player%&f ha salido del clan.'
+    player-reject-to-join: '%prefix%&#d12f1d&l| &e%player%&f rechazó la invitación del clan.'
+    set-custom-name: '%prefix%&#35d11d&l| &r%rank%&e %player%&f estableció el nombre personalizado del clan a &r%newCustomName%&f.'
+    set-message: '%prefix%&#35d11d&l| &r%rank%&e %player%&f estableció el anuncio del clan a &e%newMessage%&f.'
+    member-promoted-to-owner: '%prefix%&#35d11d&l| &e%player%&f transfirió el liderazgo del clan a &e%target%&f.'
+    member-promoted-to-manager: '%prefix%&#35d11d&l| &e%player%&f se convirtió en gerente del clan por &r%rank%&e %by%&f.'
+    manager-removed: '%prefix%&#35d11d&l| &r%rank%&e %player%&f quitó los privilegios de gerente a &e%target%&f.'
+    receive-ally-invite: '%prefix%&#35d11d&l| &fEl clan &e%clan%&f ha enviado una solicitud de alianza. Acéptala o recházala en la interfaz de aliados.'
+    new-ally-notification: '%prefix%&#35d11d&l| &f¡El clan &e%clan%&f ahora es un aliado!'
+    remove-ally-notification: '%prefix%&#35d11d&l| &r%rank%&e %player%&f eliminó al clan &e%clan%&f de los aliados.'
+    ally-removed-notification: '%prefix%&#d12f1d&l| &fEste clan fue eliminado de la lista de aliados del clan &e%clan%&f por &e%player%&f.'
+    upgrade-max-members: '%prefix%&#35d11d&l| &r%rank%&e %player%&f mejoró el número máximo de miembros a &2%newMaxMembers%&f.'
+    upgrade-max-storages: '%prefix%&#35d11d&l| &r%rank%&e %player%&f mejoró el número máximo de almacenes a &2%newMaxStorages%&f.'
+    upgrade-plugin-skill: '%prefix%&#35d11d&l| &r%rank%&e %player%&f mejoró %skillName%&f al nivel &e%newLevel%&f.'
+    set-icon: '%prefix%&#35d11d&l| &r%rank%&e %player%&f estableció el icono del clan a &e%value% (Tipo: %type%)&f.'
+    set-spawn: '%prefix%&#35d11d&l| &r%rank%&e %player%&f estableció el spawn del clan a (&c%x%&f, &a%y%&f, &b%z%&f [&cx&ay&bz&f]) (Mundo: &e%world%&f).'
+    change-permission: '%prefix%&#35d11d&l| &r%rank%&e %player%&f cambió el permiso de rango para &e%name%&f a: %newRank%'
+  commands:
+    clanplus:
+      messages:
+        non-clan-commands:
+        - ' '
+        - '&#3498ebCLAN'
+        - '&7Versión %version%'
+        - ' '
+        - '&#3498eb/clan create <nombre> &fCrear un nuevo clan'
+        - '&#3498eb/clan accept &fAceptar una invitación de clan'
+        - '&#3498eb/clan deny &fRechazar una invitación de clan'
+        - '&#3498eb/clan info <nombre clan> &fVer información de un clan específico'
+        - '&#3498eb/clan event &fVer información de eventos'
+        - '&#3498eb/clan list &fVer lista de clanes'
+        in-clan-commands:
+          messages: |2
+
+            &#3498ebCLAN
+            &7Versión %version%
+            %memberCommands%
+            %managerCommands%
+            %leaderCommands%
+          placeholder:
+            memberCommands:
+              messages: |
+                &r
+                &#34eb6bComandos para miembros
+                &#3498eb/clan list &fVer lista de clanes'
+                &#3498eb/clan info <nombre clan> &fVer información de un clan específico
+                &#3498eb/clan event &fVer información de eventos
+                &#3498eb/clan menu &fAbrir menú del clan
+                &#3498eb/clan leave &fSalir del clan
+                &#3498eb/clan setting &fConfiguración del clan
+                &#3498eb/clan upgrade &fMejorar clan
+                %command%
+              placeholder:
+                command: '&#3498eb/clan %command% &f%description%'
+            managerCommands:
+              messages: |
+                &r
+                &#1d98d1Comandos para gerentes
+                %command%
+              placeholder:
+                command: '&#3498eb/clan %command% &f%description%'
+            leaderCommands:
+              messages: |
+                &r
+                &#e8e51eComandos para líderes (Incluye comandos de gerente)
+                &#3498eb/clan setowner &fTransferir liderazgo a otro miembro
+                &#3498eb/clan disband &fDisolver el clan
+                &#3498eb/clan setpermission &fEstablecer permisos
+                %command%
+              placeholder:
+                command: '&#3498eb/clan %command% &f%description%'

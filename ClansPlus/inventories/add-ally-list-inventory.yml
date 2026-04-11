@@ -1,0 +1,165 @@
+#
+#    ____ _               ____  _
+#  / ___| | __ _ _ __   |  _ \| |_   _ ___
+# | |   | |/ _` | '_ \  | |_) | | | | / __|
+# | |___| | (_| | | | | |  __/| | |_| \__ \
+#  \____|_|\__,_|_| |_| |_|   |_|\__,_|___/
+#
+# A plugin made by Cortez_Romeo (Discord: https://discord.gg/NWbTVddmBM)
+#
+#  Notes:
+#  * Supports hex color
+#  * There are 3 main types:
+#    + material: set the value to the MATERIAL of the block
+#      > For Minecraft versions below 1.13, you can use a number in 'value:' and 'data:'
+#          Example: (value: 95 | data: 1) [https://minecraft-ids.grahamedgecombe.com/]
+#      > For versions above 1.12.2, you can directly enter the item name (the 'data:' field is no longer needed)
+#          Example: (value: BOOK) [https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html]
+#    + playerhead: used for the "bet-player:" item to display a player's head
+#    + customhead: see the section below
+#      + How to use custom-head:
+#          Step 1: Go to a custom head you want at https://minecraft-heads.com/custom-heads/
+#          Step 2: Scroll to the bottom and find the "Other" section, copy the "Value:" field and
+#                  paste it into the "value:" field of the item you want
+
+title: '&0Añadir Aliado%search%'
+title-placeholders:
+  search: ' &0(&e%search%&0)'
+rows: 5
+items:
+  border:
+    enabled: true
+    name: ''
+    type: material
+    value: BLACK_STAINED_GLASS_PANE
+    customModelData: 0
+    click-sound:
+      enabled: false
+      name: ''
+      volume: 1
+      pitch: 1
+    lore:
+    - ''
+  nextPage:
+    name: '&aSiguiente Página'
+    slot: 8
+    type: customhead
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjY3MWM0YzA0MzM3YzM4YTVjN2YzMWE1Yzc1MWY5OTFlOTZjMDNkZjczMGNkYmVlOTkzMjA2NTVjMTlkIn19fQ==
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: UI_LOOM_SELECT_PATTERN
+      volume: 1
+      pitch: 2
+    lore:
+    - '&7Ir a la página %nextPage%'
+  prevPage:
+    name: '&aPágina Anterior'
+    slot: 0
+    type: customhead
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTM5NzExMjRiZTg5YWM3ZGM5YzkyOWZlOWI2ZWZhN2EwN2NlMzdjZTFkYTJkZjY5MWJmODY2MzQ2NzQ3N2M3In19fQ==
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: UI_LOOM_SELECT_PATTERN
+      volume: 1
+      pitch: 2
+    lore:
+    - '&7Volver a la página %prevPage%'
+  search:
+    name: '&6Buscar'
+    slot: 6
+    type: material
+    value: WRITABLE_BOOK
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: UI_CARTOGRAPHY_TABLE_TAKE_RESULT
+      volume: 1
+      pitch: 1
+    lore:
+    - '&eClic aquí para buscar'
+    - '&eClic derecho para limpiar búsqueda'
+  close:
+    name: '&cCerrar'
+    slot: 4
+    type: customhead
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmViNTg4YjIxYTZmOThhZDFmZjRlMDg1YzU1MmRjYjA1MGVmYzljYWI0MjdmNDYwNDhmMThmYzgwMzQ3NWY3In19fQ==
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: BLOCK_STONE_BUTTON_CLICK_ON
+      volume: 1
+      pitch: 2
+    lore:
+    - '&eClic aquí para cerrar'
+  clan:
+    name: '&#3498eb%formatClanName%'
+    click-sound:
+      enabled: true
+      name: BLOCK_STONE_BUTTON_CLICK_ON
+      volume: 1
+      pitch: 2
+    lore:
+    - '&#565757%clanName%'
+    - '&#565757%createdDate%'
+    - ''
+    - '&f%message%'
+    - ''
+    - '&fPuntos: &#d612e0%score%'
+    - '&fPuntos de Guerra: &#e0122a%warPoint%'
+    - '&fLíder: &#e0cf12%owner%'
+    - '&fMiembros: &#31e012%memberSize%&f/&#127502%maxMembers%'
+    - '&fAliados: &#28c9d1%allySize%'
+    - ''
+    - '%checkRelation%'
+    - '%checkPermission%'
+    placeholders:
+      checkRelation:
+        'true': '&aEste clan ya es un aliado'
+        'false': '&eEste clan no es un aliado'
+        requesting: '&bYa enviaste una solicitud de alianza a este clan'
+      checkPermission:
+        'true': '&eClic aquí para invitar'
+        'false': '&cNecesitas ser %getRequiredRank%&c para hacer esto.'
+  back:
+    name: '&eVolver'
+    slot: 3
+    type: customhead
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDliMmJlZTM5YjZlZjQ3ZTE4MmQ2ZjFkY2E5ZGVhODQyZmNkNjhiZGE5YmFjYzZhNmQ2NmE4ZGNkZjNlYyJ9fX0=
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: BLOCK_STONE_BUTTON_CLICK_ON
+      volume: 1
+      pitch: 2
+    lore:
+    - '&eClic aquí para volver'
+  sort:
+    name: '&bOrdenar'
+    slot: 5
+    type: material
+    value: OAK_SIGN
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: UI_LOOM_SELECT_PATTERN
+      volume: 1
+      pitch: 1
+    lore:
+      ALL:
+      - ''
+      - '&fOrdenar por criterios específicos.'
+      - ''
+      - '&b⇨ Todos los clanes'
+      - '&7Clanes con solicitudes pendientes'
+      - ''
+      - '&eClic aquí para cambiar'
+      REQUESTING:
+      - ''
+      - '&fOrdenar por criterios específicos.'
+      - ''
+      - '&7Todos los clanes'
+      - '&b⇨ Clanes con solicitudes pendientes'
+      - ''
+      - '&eClic aquí para cambiar'

@@ -1,0 +1,100 @@
+{
+  "title": "CLAN WAR EVENT",
+  "description": "The event has ended",
+  "thumbnail": "https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/43/JAPPA_Piglin_Brute.png/",
+  "color": 16738880,
+  "maxtop": 3,
+  "fields": [
+    {
+      "name": "",
+      "fieldtype": "blank",
+      "value": "",
+      "inline": false
+    },
+    {
+      "name": "> **TOP 3 CLANS**",
+      "fieldtype": "normal",
+      "value": "Clans with the highest scores",
+      "inline": false
+    },
+    {
+      "name": ":first_place: %topScoreClaimed_1_name%",
+      "fieldtype": "normal",
+      "value": "%topScoreClaimed_1_score%",
+      "inline": false
+    },
+    {
+      "name": ":second_place: %topScoreClaimed_2_name%",
+      "fieldtype": "normal",
+      "value": "%topScoreClaimed_2_score%",
+      "inline": false
+    },
+    {
+      "name": ":third_place: %topScoreClaimed_3_name%",
+      "fieldtype": "normal",
+      "value": "%topScoreClaimed_3_score%",
+      "inline": false
+    },
+    {
+      "name": "",
+      "fieldtype": "blank",
+      "value": "",
+      "inline": false
+    },
+    {
+      "name": "> **TOP 3 HIGHEST DAMAGE**",
+      "fieldtype": "normal",
+      "value": "Players who dealt the most damage",
+      "inline": false
+    },
+    {
+      "name": ":first_place: %topDamage_1_name%",
+      "fieldtype": "normal",
+      "value": "%topDamage_1_score%",
+      "inline": false
+    },
+    {
+      "name": ":second_place: %topDamage_2_name%",
+      "fieldtype": "normal",
+      "value": "%topDamage_2_score%",
+      "inline": false
+    },
+    {
+      "name": ":third_place: %topDamage_3_name%",
+      "fieldtype": "normal",
+      "value": "%topDamage_3_score%",
+      "inline": false
+    },
+    {
+      "name": "",
+      "fieldtype": "blank",
+      "value": "",
+      "inline": false
+    },
+    {
+      "name": "Total Damage Dealt",
+      "fieldtype": "normal",
+      "value": "%totalDamagesCaused%",
+      "inline": true
+    },
+    {
+      "name": "Total Damage Taken",
+      "fieldtype": "normal",
+      "value": "%totalDamagesCollected%",
+      "inline": true
+    },
+    {
+      "name": "Total Score Collected",
+      "fieldtype": "normal",
+      "value": "%totalScoreCollected%",
+      "inline": true
+    }
+  ],
+  "placeholders": {
+    "unknown": "N/A"
+  },
+  "footer": {
+    "text": "Clan Notification",
+    "icon_url": "https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/ef/Dolphin%27s_Grace_JE1.png/"
+  }
+}

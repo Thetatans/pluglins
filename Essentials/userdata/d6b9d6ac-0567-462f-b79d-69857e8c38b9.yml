@@ -17,16 +17,16 @@ timestamps:
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1775926844702
-  login: 1775926393557
+  logout: 1775931064989
+  login: 1775933416785
 money: '9990000.0'
 last-account-name: CARROLOxO
-nickname: carro
+nickname: §c§lcarrooo
 logoutlocation:
   world: 35f7f2fb-aa7e-45a5-b8ca-4565d7a2c49b
   world-name: world
-  x: 19.81791511543843
-  y: 70.90779718977033
-  z: -275.3168550642035
-  yaw: -119.0997314453125
-  pitch: 18.750032424926758
+  x: -51.169123726792485
+  y: 72.40286320921732
+  z: -266.51108513603253
+  yaw: 55.95046615600586
+  pitch: 0.7500308752059937
