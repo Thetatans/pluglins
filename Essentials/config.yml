@@ -5,7 +5,7 @@
 ############################################################
 
 # This is the config file for EssentialsX.
-# This config was generated for version 2.22.0-dev+93-1038b3a.
+# This config was generated for version 2.22.0-dev+94-63e7c4d.
 # View the up-to-date default config at https://git.io/JG4z1
 
 # If you want to use special characters in this document, such as accented letters, you MUST save the file as UTF-8, not ANSI.
@@ -31,7 +31,7 @@ ops-name-color: '4'
 
 # The character(s) to prefix all nicknames, so that you know they are not true usernames.
 # Players with 'essentials.nick.hideprefix' will not be prefixed with the character(s).
-nickname-prefix: ''
+nickname-prefix: '~'
 
 # The maximum length allowed in nicknames. The nickname prefix is not included in this.
 max-nick-length: 16
@@ -44,11 +44,12 @@ allowed-nicks-regex: '^[a-zA-Z_0-9§]+$'
 # A list of phrases that cannot be used in nicknames. You can include regular expressions here.
 # Players with 'essentials.nick.blacklist.bypass' will be able to bypass this filter.
 nick-blacklist:
-  #- palabras prohibidas
+  #- Notch
+  #- '^Dinnerbone'
 
 # When this option is enabled, nickname length checking will exclude color codes in player names.
 # For example, if "&6Notch" has 7 characters (2 are part of a color code), a length of 5 is used when this option is set to true.
-ignore-colors-in-max-nick-length: true
+ignore-colors-in-max-nick-length: false
 
 # When this option is enabled, display names for hidden players will not be shown. This prevents players from being
 # able to see that they are online while vanished.
@@ -992,7 +993,7 @@ chat:
   # Note: The {DISPLAYNAME} placeholder includes {PREFIX} and {SUFFIX} by default.
   # Using these together may result in double prefixes/suffixes in chat.
 
-  format: '<{DISPLAYNAME}> {MESSAGE}'
+  format: '&8[&b%clansplus_clan_name%&8] &r{DISPLAYNAME}&7: &f{MESSAGE}'
   #format: '&7[{GROUP}]&r {DISPLAYNAME}&7:&r {MESSAGE}'
   #format: '&7{PREFIX}&r {NICKNAME}&r &7{SUFFIX}&r: {MESSAGE}'
 

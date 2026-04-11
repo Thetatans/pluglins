@@ -1,0 +1,226 @@
+#
+#    ____ _               ____  _
+#  / ___| | __ _ _ __   |  _ \| |_   _ ___
+# | |   | |/ _` | '_ \  | |_) | | | | / __|
+# | |___| | (_| | | | | |  __/| | |_| \__ \
+#  \____|_|\__,_|_| |_| |_|   |_|\__,_|___/
+#
+# A plugin made by Cortez_Romeo (Discord: https://discord.gg/NWbTVddmBM)
+#
+#  Notes:
+#  * Supports hex color
+#  * There are 3 main types:
+#    + material: set the value to the MATERIAL of the block
+#      > For Minecraft versions below 1.13, you can use a number in 'value:' and 'data:'
+#          Example: (value: 95 | data: 1) [https://minecraft-ids.grahamedgecombe.com/]
+#      > For versions above 1.12.2, you can directly enter the item name (the 'data:' field is no longer needed)
+#          Example: (value: BOOK) [https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html]
+#    + playerhead: used for the "bet-player:" item to display a player's head
+#    + customhead: see the section below
+#      + How to use custom-head:
+#          Step 1: Go to a custom head you want at https://minecraft-heads.com/custom-heads/
+#          Step 2: Scroll to the bottom and find the "Other" section, copy the "Value:" field and
+#                  paste it into the "value:" field of the item you want
+
+title: '&0Configuración del Clan'
+rows: 4
+items:
+  border:
+    enabled: true
+    name: ''
+    type: material
+    value: BLACK_STAINED_GLASS_PANE
+    customModelData: 0
+    click-sound:
+      enabled: false
+      name: ''
+      volume: 1
+      pitch: 1
+    lore:
+    - ''
+  close:
+    name: '&cCerrar'
+    slot: 31
+    type: customhead
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmViNTg4YjIxYTZmOThhZDFmZjRlMDg1YzU1MmRjYjA1MGVmYzljYWI0MjdmNDYwNDhmMThmYzgwMzQ3NWY3In19fQ==
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: BLOCK_STONE_BUTTON_CLICK_ON
+      volume: 1
+      pitch: 2
+    lore:
+    - '&eClic aquí para cerrar'
+  back:
+    name: '&eVolver'
+    slot: 30
+    type: customhead
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDliMmJlZTM5YjZlZjQ3ZTE4MmQ2ZjFkY2E5ZGVhODQyZmNkNjhiZGE5YmFjYzZhNmQ2NmE4ZGNkZjNlYyJ9fX0=
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: BLOCK_STONE_BUTTON_CLICK_ON
+      volume: 1
+      pitch: 2
+    lore:
+    - '&eClic aquí para volver'
+  setIcon:
+    name: '&ePersonalizar Icono del Clan'
+    slot: 10
+    type: material
+    value: item_frame
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: BLOCK_STONE_BUTTON_CLICK_ON
+      volume: 1
+      pitch: 2
+    lore:
+    - ''
+    - '&fEl icono del clan puede personalizarse usando'
+    - '&f&eMATERIAL&f o &eCABEZA PERSONALIZADA&f.'
+    - ''
+    - '&fUsa &cminecraft-heads.com&f para datos de cabeza personalizada.'
+    - ''
+    - '&eClic aquí para personalizar'
+  setCustomName:
+    name: '&ePersonalizar Nombre Personalizado'
+    slot: 11
+    type: material
+    value: name_tag
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: UI_CARTOGRAPHY_TABLE_TAKE_RESULT
+      volume: 1
+      pitch: 1
+    lore:
+    - ''
+    - '&fEl nombre personalizado es un subtítulo que puede incluir'
+    - '&fcolores, caracteres especiales y espacios.'
+    - ''
+    - '%checkPermission%'
+    placeholders:
+      checkPermission:
+        'true': '&eClic aquí para aplicar'
+        'false': '&cDebes ser %getRequiredRank%&c para realizar esto.'
+  setMessage:
+    name: '&ePersonalizar Mensaje'
+    slot: 12
+    type: material
+    value: flower_banner_pattern
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: UI_CARTOGRAPHY_TABLE_TAKE_RESULT
+      volume: 1
+      pitch: 1
+    lore:
+    - ''
+    - '&fEl mensaje del clan se muestra cuando un miembro inicia sesión'
+    - '&fo al usar comandos o interfaces.'
+    - ''
+    - '&fPuede usarse para anuncios o actualizaciones.'
+    - ''
+    - '%checkPermission%'
+    placeholders:
+      checkPermission:
+        'true': '&eClic aquí para aplicar'
+        'false': '&cDebes ser %getRequiredRank%&c para realizar esto.'
+  setSpawn:
+    name: '&eEstablecer Spawn del Clan'
+    slot: 13
+    type: material
+    value: red_bed
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: BLOCK_STONE_BUTTON_CLICK_ON
+      volume: 1
+      pitch: 2
+    lore:
+    - ''
+    - '&fEl spawn del clan es un punto de teletransporte para miembros.'
+    - ''
+    - '%checkPermission%'
+    placeholders:
+      checkPermission:
+        'true': '&eClic aquí para establecer spawn en tu ubicación actual'
+        'false': '&cDebes ser %getRequiredRank%&c para realizar esto.'
+  setPermission:
+    name: '&eConfigurar Permisos'
+    slot: 14
+    type: material
+    value: totem_of_undying
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: BLOCK_STONE_BUTTON_CLICK_ON
+      volume: 1
+      pitch: 2
+    lore:
+    - ''
+    - '&fConfigura los permisos de rango para tu clan.'
+    - ''
+    - '&fInvitar Miembros: %invite_rank%'
+    - '&fExpulsar Miembros: %kick_rank%'
+    - '&fNombre Personalizado: %setcustomname_rank%'
+    - '&fIcono: %seticon_rank%'
+    - '&fTeletransportar a Spawn: %spawn_rank%'
+    - '&fEstablecer Spawn: %setspawn_rank%'
+    - '&fMensaje Personalizado: %setmessage_rank%'
+    - '&fAñadir Gerente: %setmanager_rank%'
+    - '&fQuitar Gerente: %removemanager_rank%'
+    - '&fUsar Chat del Clan: %chat_rank%'
+    - '&fMejorar: %upgrade_rank%'
+    - '&fGestionar Aliados: %manageally_rank%'
+    - '&fAbrir Almacén: %openstorage_rank%'
+    - ''
+    - '%checkPermission%'
+    placeholders:
+      checkPermission:
+        'true': '&eClic aquí para configurar'
+        'false': '&cDebes ser %getRequiredRank%&c para realizar esto.'
+  setDiscord:
+    name: '&eEstablecer Discord'
+    slot: 15
+    type: customhead
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzM5ZWU3MTU0OTc5YjNmODc3MzVhMWM4YWMwODc4MTRiNzkyOGQwNTc2YTI2OTViYTAxZWQ2MTYzMTk0MjA0NSJ9fX0=
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: BLOCK_STONE_BUTTON_CLICK_ON
+      volume: 1
+      pitch: 2
+    lore:
+    - ''
+    - '&fUsa Discord para anuncios del clan'
+    - '&fo sincronizar el chat del clan a un canal de Discord.'
+    - ''
+    - '%checkPermission%'
+    placeholders:
+      checkPermission:
+        'true': '&eClic aquí para configurar'
+        'false': '&cDebes ser %getRequiredRank%&c para realizar esto.'
+  disband:
+    name: '&eDisolver Clan'
+    slot: 16
+    type: customhead
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmUwZmQxMDE5OWU4ZTRmY2RhYmNhZTRmODVjODU5MTgxMjdhN2M1NTUzYWQyMzVmMDFjNTZkMThiYjk0NzBkMyJ9fX0=
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: BLOCK_STONE_BUTTON_CLICK_ON
+      volume: 1
+      pitch: 2
+    lore:
+    - ''
+    - '&fDisolver eliminará todos los datos del clan, incluyendo'
+    - '&fmejoras, miembros y todo contenido relacionado.'
+    - '&fEsta acción es irreversible.'
+    - ''
+    - '%checkPermission%'
+    placeholders:
+      checkPermission:
+        'true': '&eClic aquí para confirmar'
+        'false': '&cDebes ser %getRequiredRank%&c para realizar esto.'

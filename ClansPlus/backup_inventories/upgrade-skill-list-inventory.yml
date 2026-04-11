@@ -1,0 +1,259 @@
+#
+#    ____ _               ____  _
+#  / ___| | __ _ _ __   |  _ \| |_   _ ___
+# | |   | |/ _` | '_ \  | |_) | | | | / __|
+# | |___| | (_| | | | | |  __/| | |_| \__ \
+#  \____|_|\__,_|_| |_| |_|   |_|\__,_|___/
+#
+# A plugin made by Cortez_Romeo (Discord: https://discord.gg/NWbTVddmBM)
+#
+#  Notes:
+#  * Supports hex color
+#  * There are 3 main types:
+#    + material: set the value to the MATERIAL of the block
+#      > For Minecraft versions below 1.13, you can use a number in 'value:' and 'data:'
+#          Example: (value: 95 | data: 1) [https://minecraft-ids.grahamedgecombe.com/]
+#      > For versions above 1.12.2, you can directly enter the item name (the 'data:' field is no longer needed)
+#          Example: (value: BOOK) [https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html]
+#    + playerhead: used for the "bet-player:" item to display a player's head
+#    + customhead: see the section below
+#      + How to use custom-head:
+#          Step 1: Go to a custom head you want at https://minecraft-heads.com/custom-heads/
+#          Step 2: Scroll to the bottom and find the "Other" section, copy the "Value:" field and
+#                  paste it into the "value:" field of the item you want
+
+title: '&0Mejorar Habilidad %skillName%'
+rows: 6
+skill-track:
+- 9
+- 18
+- 27
+- 28
+- 29
+- 20
+- 11
+- 2
+- 3
+- 4
+- 13
+- 22
+- 31
+- 32
+- 33
+- 24
+- 15
+- 6
+- 7
+- 8
+- 17
+- 26
+- 35
+- 44
+- 53
+skills:
+  critical_hit:
+    unlocked:
+      name: '&#fc4103Golpe Crítico &e[Nivel: %level%]'
+      type: material
+      value: GREEN_STAINED_GLASS_PANE
+      customModelData: 0
+      lore:
+      - ''
+      - '&8- &fDaño: &7%oldOnHitDamage% DMG &e⇨ &6%newOnHitDamage% DMG'
+      - '&8- &fTasa de Activación: &7%oldRate%% &e⇨ &6%newRate%%'
+      - ''
+      - '&aDesbloqueado'
+    locked:
+      name: '&#fc4103Golpe Crítico &e[Nivel: %level%]'
+      type: material
+      value: RED_STAINED_GLASS_PANE
+      customModelData: 0
+      lore:
+      - ''
+      - '&8- &fDaño: &7%oldOnHitDamage% DMG &e⇨ &6%newOnHitDamage% DMG'
+      - '&8- &fTasa de Activación: &7%oldRate%% &e⇨ &6%newRate%%'
+      - ''
+      - '&fRequiere: %currencySymbol%%price% &e%currencyName%'
+      - ''
+      - '&eClic aquí para desbloquear'
+  dodge:
+    unlocked:
+      name: '&#03fcfcEsquivar &e[Nivel: %level%]'
+      type: material
+      value: GREEN_STAINED_GLASS_PANE
+      customModelData: 0
+      lore:
+      - ''
+      - '&8- &fTasa de Activación: &7%oldRate%% &e⇨ &6%newRate%%'
+      - ''
+      - '&aDesbloqueado'
+      customLore:
+        enabled: true
+        level:
+          '2':
+          - ''
+          - '&8- &fTasa de Activación: &7%oldRate%% &e⇨ &6%newRate%%'
+          - '&8- &fReflejar &c%damageReflectionEvaluate% &fdaño'
+          - '  &fal atacante.'
+          - ''
+          - '&aDesbloqueado'
+    locked:
+      name: '&#03fcfcEsquivar &e[Nivel: %level%]'
+      type: material
+      value: RED_STAINED_GLASS_PANE
+      customModelData: 0
+      lore:
+      - ''
+      - '&8- &fTasa de Activación: &7%oldRate%% &e⇨ &6%newRate%%'
+      - ''
+      - '&fRequiere: %currencySymbol%%price% %currencyName%'
+      - ''
+      - '&eClic aquí para desbloquear'
+      customLore:
+        enabled: true
+        level:
+          '2':
+          - ''
+          - '&8- &fTasa de Activación: &7%oldRate%% &e⇨ &6%newRate%%'
+          - '&8- &fReflejar &c%damageReflectionEvaluate% &fdaño'
+          - '  &fal atacante.'
+          - ''
+          - '&fRequiere: %currencySymbol%%price% %currencyName%'
+          - ''
+          - '&eClic aquí para desbloquear'
+  life_steal:
+    unlocked:
+      name: '&#fc9403Robo de Vida &e[Nivel: %level%]'
+      type: material
+      value: GREEN_STAINED_GLASS_PANE
+      customModelData: 0
+      lore:
+      - ''
+      - '&8- &fCuración: &7%oldHeal% ❤ &e⇨ &6%newHeal% ❤'
+      - '&8- &fTasa de Activación: &7%oldRate%% &e⇨ &6%newRate%%'
+      - ''
+      - '&aDesbloqueado'
+    locked:
+      name: '&#fc9403Robo de Vida &e[Nivel: %level%]'
+      type: material
+      value: RED_STAINED_GLASS_PANE
+      customModelData: 0
+      lore:
+      - ''
+      - '&8- &fCuración: &7%oldHeal% ❤ &e⇨ &6%newHeal% ❤'
+      - '&8- &fTasa de Activación: &7%oldRate%% &e⇨ &6%newRate%%'
+      - ''
+      - '&fRequiere: %currencySymbol%%price% %currencyName%'
+      - ''
+      - '&eClic aquí para desbloquear'
+  boost_score:
+    unlocked:
+      name: '&#fc03c6Impulso de Puntos &e[Nivel: %level%]'
+      type: material
+      value: GREEN_STAINED_GLASS_PANE
+      customModelData: 0
+      lore:
+      - ''
+      - '&8- &fPuntos Extra: &7%oldBoostScore% PTS &e⇨ &6%newBoostScore% PTS'
+      - ''
+      - '&aDesbloqueado'
+    locked:
+      name: '&#fc03c6Impulso de Puntos &e[Nivel: %level%]'
+      type: material
+      value: RED_STAINED_GLASS_PANE
+      customModelData: 0
+      lore:
+      - ''
+      - '&8- &fPuntos Extra: &7%oldBoostScore% PTS &e⇨ &6%newBoostScore% PTS'
+      - ''
+      - '&fRequiere: %currencySymbol%%price% %currencyName%'
+      - ''
+      - '&eClic aquí para desbloquear'
+items:
+  border:
+    enabled: true
+    name: ''
+    type: material
+    value: BLACK_STAINED_GLASS_PANE
+    customModelData: 0
+    click-sound:
+      enabled: false
+      name: ''
+      volume: 1
+      pitch: 1
+    lore:
+    - ''
+  skillReview:
+    name: '%skillName%'
+    slot: 0
+    lore:
+    - '%status%'
+    - ''
+    - '%skillDescription%'
+    - ''
+    - '&fProgreso:'
+    - '%progressBar% &a%currentLevel%&7/&2%maxLevel%'
+  invalidSkillLevel:
+    name: '&7Esta habilidad no está configurada'
+    type: material
+    value: LIGHT_GRAY_STAINED_GLASS_PANE
+    customModelData: 0
+    click-sound:
+      enabled: false
+      name: ''
+      volume: 1
+      pitch: 1
+    lore:
+    - '&cNo se puede mejorar'
+  nextPage:
+    name: '&aSiguiente Página'
+    slot: 50
+    type: customhead
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjY3MWM0YzA0MzM3YzM4YTVjN2YzMWE1Yzc1MWY5OTFlOTZjMDNkZjczMGNkYmVlOTkzMjA2NTVjMTlkIn19fQ==
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: UI_LOOM_SELECT_PATTERN
+      volume: 1
+      pitch: 2
+    lore:
+    - '&7A la página %nextPage%'
+  prevPage:
+    name: '&aPágina Anterior'
+    slot: 47
+    type: customhead
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTM5NzExMjRiZTg5YWM3ZGM5YzkyOWZlOWI2ZWZhN2EwN2NlMzdjZTFkYTJkZjY5MWJmODY2MzQ2NzQ3N2M3In19fQ==
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: UI_LOOM_SELECT_PATTERN
+      volume: 1
+      pitch: 2
+    lore:
+    - '&7Volver a la página %prevPage%'
+  close:
+    name: '&cCerrar'
+    slot: 49
+    type: customhead
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmViNTg4YjIxYTZmOThhZDFmZjRlMDg1YzU1MmRjYjA1MGVmYzljYWI0MjdmNDYwNDhmMThmYzgwMzQ3NWY3In19fQ==
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: BLOCK_STONE_BUTTON_CLICK_ON
+      volume: 1
+      pitch: 2
+    lore:
+    - '&eClic aquí para cerrar'
+  back:
+    name: '&eVolver'
+    slot: 48
+    type: customhead
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDliMmJlZTM5YjZlZjQ3ZTE4MmQ2ZjFkY2E5ZGVhODQyZmNkNjhiZGE5YmFjYzZhNmQ2NmE4ZGNkZjNlYyJ9fX0=
+    customModelData: 0
+    click-sound:
+      enabled: true
+      name: BLOCK_STONE_BUTTON_CLICK_ON
+      volume: 1
+      pitch: 2
+    lore:
+    - '&eClic aquí para volver'
