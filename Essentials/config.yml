@@ -993,7 +993,7 @@ chat:
   # Note: The {DISPLAYNAME} placeholder includes {PREFIX} and {SUFFIX} by default.
   # Using these together may result in double prefixes/suffixes in chat.
 
-  format: '&8[&b%clansplus_clan_name%&8] &r{DISPLAYNAME}&7: &f{MESSAGE}'
+  format: '{DISPLAYNAME} {MESSAGE}'  
   #format: '&7[{GROUP}]&r {DISPLAYNAME}&7:&r {MESSAGE}'
   #format: '&7{PREFIX}&r {NICKNAME}&r &7{SUFFIX}&r: {MESSAGE}'
 
