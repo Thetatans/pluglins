@@ -1,0 +1,98 @@
+# ----------------------------------------------- #
+#         Configuración de clanes carrrito v2.0        #
+# ----------------------------------------------- #
+
+# TIPO DE ALMACENAMIENTO DE DATOS
+# Opciones: "YAML" (archivos), "MYSQL" (base de datos)
+storage-type: "YAML"
+
+# CONFIGURACIÓN DE MYSQL
+database:
+  host: "localhost"
+  port: 3306
+  database: "ej:carrolo"
+  username: "root"
+  password: "tu_contraseña_segura"
+
+# ----------------------------------------------- #
+#               SISTEMA DE CLANES                 #
+# ----------------------------------------------- #
+clanes:
+  costo-creacion: 5000.0
+  miembros-maximos-inicial: 4
+  nombre-longitud-min: 3
+  nombre-longitud-max: 16
+  tag-longitud-min: 2
+  tag-longitud-max: 5
+
+  lista-colores:
+    - "GOLD"
+    - "LIGHT_PURPLE"
+    - "AQUA"
+    - "YELLOW"
+    - "GREEN"
+    - "RED"
+    - "DARK_AQUA"
+    - "DARK_PURPLE"
+    - "#FF5733" # Naranja
+    - "#33FF57" # Verde Lima
+    - "#33A2FF" # Azul Cielo
+    - "#FF33A2" # Rosa
+
+# ----------------------------------------------- #
+#                FORMATO DEL CHAT                 #
+# ----------------------------------------------- #
+chat-format:
+  enabled: true
+  format: "&8[&a{clan_name}&8] &r{player_name}&7: &f{message}"
+
+# ----------------------------------------------- #
+#            SISTEMA DE TERRITORIOS (PODER)       #
+# ----------------------------------------------- #
+territorios:
+  enabled: true
+
+  # --- Sistema de Poder ---
+  # Poder inicial que tiene un clan al ser creado.
+  poder-inicial: 10
+  # Poder máximo que un clan puede acumular.
+  poder-maximo: 100
+  # Poder ganado por matar a un miembro de un clan enemigo.
+  poder-por-kill: 2
+  # Poder perdido cuando un miembro de tu clan es asesinado por un enemigo.
+  poder-por-muerte: 1
+
+  # --- Sistema de Reclamo (Claim) ---
+  # El poder necesario por cada chunk que un clan quiera reclamar.
+  # Ejemplo: Para 3 chunks, se necesitaría 3 * 5 = 15 de poder.
+  poder-por-chunk: 5
+
+  # --- Sistema de Guerra por Territorio ---
+  # Si es 'true', durante una guerra de territorios, los clanes enemigos pueden
+  # romper y colocar bloques en los chunks reclamados por el otro.
+  # ¡ADVERTENCIA! Esto permite el "griefing" como mecánica de guerra.
+  # JOAS SI LEES ESTO LO VOY A DEJAR EN FALSE HASTA QUE TU VERIFIQUES QUE FUNCIONA BIEN, SI LO DEJO EN TRUE PUEDE AFECTAR EL SISTEMA DE PROTECCIONES, lo especificare para protecciones de clanes
+  destruccion-en-guerra: true
+
+# ----------------------------------------------- #
+#            SISTEMA DE RANGOS AUTOMÁTICOS        #
+# ----------------------------------------------- #
+rangos-automaticos:
+  enabled: true
+  default:
+    display-name: "&7Recluta"
+  rangos:
+    soldado:
+      display-name: "&aSoldado"
+      requisitos:
+        tiempo-en-clan-horas: 10
+        kills: 50
+      ventajas:
+        bonus-vida: 2.0
+    veterano:
+      display-name: "&6Veterano"
+      requisitos:
+        tiempo-en-clan-horas: 20
+        kills: 250
+      ventajas:
+        bonus-vida: 4.0
